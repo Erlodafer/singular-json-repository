@@ -1,337 +1,85 @@
 [
-  {
-    "id": "https://iili.io/FDE8fOQ.png",
-    "title": "Guatemala",
-    "tricode": "GUA"
-  },
-  {
-    "id": "https://iili.io/FZ96XMg.png",
-    "title": "Argentina",
-    "tricode": "ARG"
-  },
-  {
-    "id": "https://iili.io/FytNX1V.png",
-    "title": "Antigua y Barbuda",
-    "tricode": "AYB"
-  },
-  {
-    "id": "https://iili.io/FZ96hPa.png",
-    "title": "Austria"
-  },
-  {
-    "id": "https://iili.io/FytCEoN.png",
-    "title": "Bahamas"
-  },
-  {
-    "id": "https://iili.io/FZ96wKJ.png",
-    "title": "Barbados"
-  },
-  {
-    "id": "https://iili.io/FZ96OSR.png",
-    "title": "Bélgica"
-  },
-  {
-    "id": "https://iili.io/FZ96OSR.png",
-    "title": "Bosnia y Herzegovina"
-  },
-  {
-    "id": "https://iili.io/FZ96k9p.png",
-    "title": "Bolivia"
-  },
-  {
-    "id": "https://iili.io/FZ96vAN.png",
-    "title": "Brasil"
-  },
-  {
-    "id": "https://iili.io/FZ968NI.png",
-    "title": "Bulgaria"
-  },
-  {
-    "id": "https://iili.io/FZ96Stt.png",
-    "title": "Canadá"
-  },
-  {
-    "id": "https://iili.io/FZ96rVn.png",
-    "title": "Chile"
-  },
-  {
-    "id": "https://iili.io/FZ964Ps.png",
-    "title": "China"
-  },
-  {
-    "id": "https://iili.io/FZ96PKG.png",
-    "title": "Colombia"
-  },
-  {
-    "id": "https://iili.io/FZ96sS4.png",
-    "title": "Costa Rica"
-  },
-  {
-    "id": "https://iili.io/FZ96QHl.png",
-    "title": "Croacia"
-  },
-  {
-    "id": "https://iili.io/FZ96ZR2.png",
-    "title": "Chipre"
-  },
-  {
-    "id": "https://iili.io/Fyt68qF.png",
-    "title": "Cuba"
-  },
-  {
-    "id": "https://iili.io/FZ96tNS.png",
-    "title": "República Checa"
-  },
-  {
-    "id": "https://iili.io/FZ96DD7.png",
-    "title": "Dinamarca"
-  },
-  {
-    "id": "https://iili.io/FZ96mx9.png",
-    "title": "Ecuador"
-  },
-  {
-    "id": "https://iili.io/FZ96pVe.png",
-    "title": "Egipto"
-  },
-  {
-    "id": "https://iili.io/FZ96yiu.png",
-    "title": "El Salvador"
-  },
-  {
-    "id": "https://iili.io/FZ9PHKb.png",
-    "title": "Estonia"
-  },
-  {
-    "id": "https://iili.io/FZ9PJlj.png",
-    "title": "Finlandia"
-  },
-  {
-    "id": "https://iili.io/FZ9PdUx.png",
-    "title": "Francia"
-  },
-  {
-    "id": "https://iili.io/FZ9P3HQ.png",
-    "title": "Georgia"
-  },
-  {
-    "id": "https://iili.io/FZ9PFRV.png",
-    "title": "Alemania"
-  },
-  {
-    "id": "https://iili.io/FZ9PKOB.png",
-    "title": "Grecia"
-  },
-  {
-    "id": "https://iili.io/FZ9PfDP.png",
-    "title": "Hong Kong"
-  },
-  {
-    "id": "https://iili.io/FZ9PBx1.png",
-    "title": "Hungría"
-  },
-  {
-    "id": "https://iili.io/FZ9PCWF.png",
-    "title": "Indonesia"
-  },
-  {
-    "id": "https://iili.io/FZ9Pnig.png",
-    "title": "India"
-  },
-  {
-    "id": "https://iili.io/FZ94YkN.png",
-    "title": "Irán"
-  },
-  {
-    "id": "https://iili.io/FytEus9.png",
-    "title": "Islas Vírgenes USA"
-  },
-  {
-    "id": "https://iili.io/FZ94apI.png",
-    "title": "Israel"
-  },
-  {
-    "id": "https://iili.io/FZ941Qn.png",
-    "title": "Kazajistán"
-  },
-  {
-    "id": "https://iili.io/FZ94GBs.png",
-    "title": "Letonia"
-  },
-  {
-    "id": "https://iili.io/FZ94MEG.png",
-    "title": "Líbano"
-  },
-  {
-    "id": "https://iili.io/FZ94V4f.png",
-    "title": "Corea del Sur"
-  },
-  {
-    "id": "https://iili.io/FZ94X24.png",
-    "title": "Lituania"
-  },
-  {
-    "id": "https://iili.io/FZ94jv2.png",
-    "title": "Luxemburgo"
-  },
-  {
-    "id": "https://iili.io/FZ94OT7.png",
-    "title": "Marruecos"
-  },
-  {
-    "id": "https://iili.io/FZ94ej9.png",
-    "title": "Moldavia"
-  },
-  {
-    "id": "https://iili.io/FZ94kQe.png",
-    "title": "México"
-  },
-  {
-    "id": "https://iili.io/FZ94SEb.png",
-    "title": "Mónaco"
-  },
-  {
-    "id": "https://iili.io/FZ94U4j.png",
-    "title": "Países Bajos"
-  },
-  {
-    "id": "https://iili.io/FZ944YQ.png",
-    "title": "Noruega"
-  },
-  {
-    "id": "https://iili.io/FZ946vV.png",
-    "title": "Nueva Zelanda"
-  },
-  {
-    "id": "https://iili.io/FZ94QZF.png",
-    "title": "Pakistán"
-  },
-  {
-    "id": "https://iili.io/FytXYNf.png",
-    "title": "Panamá"
-  },
-  {
-    "id": "https://iili.io/FZ94tCg.png",
-    "title": "Paraguay"
-  },
-  {
-    "id": "https://iili.io/FZ94DGa.png",
-    "title": "Perú"
-  },
-  {
-    "id": "https://iili.io/FZ94yaR.png",
-    "title": "Polonia"
-  },
-  {
-    "id": "https://iili.io/FZ96duI.png",
-    "title": "Portugal"
-  },
-  {
-    "id": "https://iili.io/FZ962jt.png",
-    "title": "Rumania"
-  },
-  {
-    "id": "https://iili.io/Fyt6S0g.png",
-    "title": "Santa Lucía"
-  },
-  {
-    "id": "https://iili.io/FZ963ZX.png",
-    "title": "Sudáfrica"
-  },
-  {
-    "id": "https://iili.io/FytkZTF.png",
-    "title": "Surinam"
-  },
-  {
-    "id": "https://iili.io/FZ96q6G.png",
-    "title": "Eslovaquia"
-  },
-  {
-    "id": "https://iili.io/FZ96o8l.png",
-    "title": "Serbia"
-  },
-  {
-    "id": "https://iili.io/FZ96z92.png",
-    "title": "Suiza"
-  },
-  {
-    "id": "https://iili.io/FZ96Tw7.png",
-    "title": "Suecia"
-  },
-  {
-    "id": "https://iili.io/FZ96ut9.png",
-    "title": "Tailandia"
-  },
-  {
-    "id": "https://iili.io/FZ96Rne.png",
-    "title": "Togo"
-  },
-  {
-    "id": "https://iili.io/FZ965Mu.png",
-    "title": "China Taipéi"
-  },
-  {
-    "id": "https://iili.io/FZ9676b.png",
-    "title": "Túnez"
-  },
-  {
-    "id": "https://iili.io/FZ96aFj.png",
-    "title": "Turquía"
-  },
-  {
-    "id": "https://iili.io/FZ96ccx.png",
-    "title": "Ucrania"
-  },
-  {
-    "id": "https://iili.io/FZ96l8Q.png",
-    "title": "Uruguay"
-  },
-  {
-    "id": "https://iili.io/FZ96EAB.png",
-    "title": "Estados Unidos"
-  },
-  {
-    "id": "https://iili.io/FZ96GwP.png",
-    "title": "Uzbekistán"
-  },
-  {
-    "id": "https://iili.io/FZ96Mt1.png",
-    "title": "Vietnam"
-  },
-  {
-    "id": "https://iili.io/FZ96WoF.png",
-    "title": "Zimbabue"
-  },
-  {
-    "id": "https://iili.io/KWmx2ls.png",
-    "title": "Colusa"
-  },
-  {
-    "id": "https://iili.io/KNKSf1a.png",
-    "title": "Colombia - Holanda"
-  },
-  {
-    "id": "https://iili.io/KNKSsvR.png",
-    "title": "El Salvador - Guatemala"
-  },
-  {
-    "id": "https://iili.io/KsnzGNR.png",
-    "title": "China - Ecuador"
-  },
-  {
-    "id": "https://iili.io/KDuaKmJ.png",
-    "title": "Ecuador - Italia"
-  },
-  {
-    "id": "https://iili.io/KsnzEAv.png",
-    "title": "Colombia - Canadá"
-  },
-  {
-    "id": "https://iili.io/KsxVQx2.png",
-    "title": "Guatemala - México"
-  },
-  {
-    "id": "https://iili.io/KsxWhq7.png",
-    "title": "Colombia - Venezuela"
-  }
+  { "id": "https://iili.io/FDE8fOQ.png", "title": "Guatemala", "eng": "Guatemala" },
+  { "id": "https://iili.io/FZ96XMg.png", "title": "Argentina", "eng": "Argentina" },
+  { "id": "https://iili.io/FytNX1V.png", "title": "Antigua y Barbuda", "eng": "Antigua and Barbuda" },
+  { "id": "https://iili.io/FZ96hPa.png", "title": "Austria", "eng": "Austria" },
+  { "id": "https://iili.io/FytCEoN.png", "title": "Bahamas", "eng": "Bahamas" },
+  { "id": "https://iili.io/FZ96wKJ.png", "title": "Barbados", "eng": "Barbados" },
+  { "id": "https://iili.io/FZ96OSR.png", "title": "Bélgica", "eng": "Belgium" },
+  { "id": "https://iili.io/FZ96OSR.png", "title": "Bosnia y Herzegovina", "eng": "Bosnia and Herzegovina" },
+  { "id": "https://iili.io/FZ96k9p.png", "title": "Bolivia", "eng": "Bolivia" },
+  { "id": "https://iili.io/FZ96vAN.png", "title": "Brasil", "eng": "Brazil" },
+  { "id": "https://iili.io/FZ968NI.png", "title": "Bulgaria", "eng": "Bulgaria" },
+  { "id": "https://iili.io/FZ96Stt.png", "title": "Canadá", "eng": "Canada" },
+  { "id": "https://iili.io/FZ96rVn.png", "title": "Chile", "eng": "Chile" },
+  { "id": "https://iili.io/FZ964Ps.png", "title": "China", "eng": "China" },
+  { "id": "https://iili.io/FZ96PKG.png", "title": "Colombia", "eng": "Colombia" },
+  { "id": "https://iili.io/FZ96sS4.png", "title": "Costa Rica", "eng": "Costa Rica" },
+  { "id": "https://iili.io/FZ96QHl.png", "title": "Croacia", "eng": "Croatia" },
+  { "id": "https://iili.io/FZ96ZR2.png", "title": "Chipre", "eng": "Cyprus" },
+  { "id": "https://iili.io/Fyt68qF.png", "title": "Cuba", "eng": "Cuba" },
+  { "id": "https://iili.io/FZ96tNS.png", "title": "Chequia", "eng": "Czechia" },
+  { "id": "https://iili.io/FZ96DD7.png", "title": "Dinamarca", "eng": "Denmark" },
+  { "id": "https://iili.io/FZ96mx9.png", "title": "Ecuador", "eng": "Ecuador" },
+  { "id": "https://iili.io/FZ96pVe.png", "title": "Egipto", "eng": "Egypt" },
+  { "id": "https://iili.io/FZ96yiu.png", "title": "El Salvador", "eng": "El Salvador" },
+  { "id": "https://iili.io/FZ9PHKb.png", "title": "Estonia", "eng": "Estonia" },
+  { "id": "https://iili.io/FZ9PJlj.png", "title": "Finlandia", "eng": "Finland" },
+  { "id": "https://iili.io/FZ9PdUx.png", "title": "Francia", "eng": "France" },
+  { "id": "https://iili.io/FZ9P3HQ.png", "title": "Georgia", "eng": "Georgia" },
+  { "id": "https://iili.io/FZ9PFRV.png", "title": "Alemania", "eng": "Germany" },
+  { "id": "https://iili.io/FZ9PKOB.png", "title": "Grecia", "eng": "Greece" },
+  { "id": "https://iili.io/FZ9PfDP.png", "title": "Hong Kong", "eng": "Hong Kong" },
+  { "id": "https://iili.io/FZ9PBx1.png", "title": "Hungría", "eng": "Hungary" },
+  { "id": "https://iili.io/FZ9PCWF.png", "title": "Indonesia", "eng": "Indonesia" },
+  { "id": "https://iili.io/FZ9Pnig.png", "title": "India", "eng": "India" },
+  { "id": "https://iili.io/FZ94YkN.png", "title": "Irán", "eng": "Iran" },
+  { "id": "https://iili.io/FytEus9.png", "title": "Islas Vírgenes de los Estados Unidos", "eng": "United States Virgin Islands" },
+  { "id": "https://iili.io/FZ94apI.png", "title": "Israel", "eng": "Israel" },
+  { "id": "https://iili.io/FZ941Qn.png", "title": "Kazajistán", "eng": "Kazakhstan" },
+  { "id": "https://iili.io/FZ94GBs.png", "title": "Letonia", "eng": "Latvia" },
+  { "id": "https://iili.io/FZ94MEG.png", "title": "Líbano", "eng": "Lebanon" },
+  { "id": "https://iili.io/FZ94V4f.png", "title": "Corea del Sur", "eng": "South Korea" },
+  { "id": "https://iili.io/FZ94X24.png", "title": "Lituania", "eng": "Lithuania" },
+  { "id": "https://iili.io/FZ94jv2.png", "title": "Luxemburgo", "eng": "Luxembourg" },
+  { "id": "https://iili.io/FZ94OT7.png", "title": "Marruecos", "eng": "Morocco" },
+  { "id": "https://iili.io/FZ94ej9.png", "title": "Moldavia", "eng": "Moldova" },
+  { "id": "https://iili.io/FZ94kQe.png", "title": "México", "eng": "Mexico" },
+  { "id": "https://iili.io/FZ94SEb.png", "title": "Mónaco", "eng": "Monaco" },
+  { "id": "https://iili.io/FZ94U4j.png", "title": "Países Bajos", "eng": "Netherlands" },
+  { "id": "https://iili.io/FZ944YQ.png", "title": "Noruega", "eng": "Norway" },
+  { "id": "https://iili.io/FZ946vV.png", "title": "Nueva Zelanda", "eng": "New Zealand" },
+  { "id": "https://iili.io/FZ94QZF.png", "title": "Pakistán", "eng": "Pakistan" },
+  { "id": "https://iili.io/FytXYNf.png", "title": "Panamá", "eng": "Panama" },
+  { "id": "https://iili.io/FZ94tCg.png", "title": "Paraguay", "eng": "Paraguay" },
+  { "id": "https://iili.io/FZ94DGa.png", "title": "Perú", "eng": "Peru" },
+  { "id": "https://iili.io/FZ94yaR.png", "title": "Polonia", "eng": "Poland" },
+  { "id": "https://iili.io/FZ96duI.png", "title": "Portugal", "eng": "Portugal" },
+  { "id": "https://iili.io/FZ962jt.png", "title": "Rumania", "eng": "Romania" },
+  { "id": "https://iili.io/Fyt6S0g.png", "title": "Santa Lucía", "eng": "Saint Lucia" },
+  { "id": "https://iili.io/FZ963ZX.png", "title": "Sudáfrica", "eng": "South Africa" },
+  { "id": "https://iili.io/FytkZTF.png", "title": "Surinam", "eng": "Suriname" },
+  { "id": "https://iili.io/FZ96q6G.png", "title": "Eslovaquia", "eng": "Slovakia" },
+  { "id": "https://iili.io/FZ96o8l.png", "title": "Serbia", "eng": "Serbia" },
+  { "id": "https://iili.io/FZ96z92.png", "title": "Suiza", "eng": "Switzerland" },
+  { "id": "https://iili.io/FZ96Tw7.png", "title": "Suecia", "eng": "Sweden" },
+  { "id": "https://iili.io/FZ96ut9.png", "title": "Tailandia", "eng": "Thailand" },
+  { "id": "https://iili.io/FZ96Rne.png", "title": "Togo", "eng": "Togo" },
+  { "id": "https://iili.io/FZ965Mu.png", "title": "China Taipéi", "eng": "Chinese Taipei" },
+  { "id": "https://iili.io/FZ9676b.png", "title": "Túnez", "eng": "Tunisia" },
+  { "id": "https://iili.io/FZ96aFj.png", "title": "Turquía", "eng": "Türkiye" },
+  { "id": "https://iili.io/FZ96ccx.png", "title": "Ucrania", "eng": "Ukraine" },
+  { "id": "https://iili.io/FZ96l8Q.png", "title": "Uruguay", "eng": "Uruguay" },
+  { "id": "https://iili.io/FZ96EAB.png", "title": "Estados Unidos", "eng": "United States" },
+  { "id": "https://iili.io/FZ96GwP.png", "title": "Uzbekistán", "eng": "Uzbekistan" },
+  { "id": "https://iili.io/FZ96Mt1.png", "title": "Vietnam", "eng": "Vietnam" },
+  { "id": "https://iili.io/FZ96WoF.png", "title": "Zimbabue", "eng": "Zimbabwe" },
+  { "id": "https://iili.io/KWmx2ls.png", "title": "Colusa", "eng": "Colusa" },
+  { "id": "https://iili.io/KNKSf1a.png", "title": "Colombia - Holanda", "eng": "Colombia - Netherlands" },
+  { "id": "https://iili.io/KNKSsvR.png", "title": "El Salvador - Guatemala", "eng": "El Salvador - Guatemala" },
+  { "id": "https://iili.io/KsnzGNR.png", "title": "China - Ecuador", "eng": "China - Ecuador" },
+  { "id": "https://iili.io/KDuaKmJ.png", "title": "Ecuador - Italia", "eng": "Ecuador - Italy" },
+  { "id": "https://iili.io/KsnzEAv.png", "title": "Colombia - Canadá", "eng": "Colombia - Canada" },
+  { "id": "https://iili.io/KsxVQx2.png", "title": "Guatemala - México", "eng": "Guatemala - Mexico" },
+  { "id": "https://iili.io/KsxWhq7.png", "title": "Colombia - Venezuela", "eng": "Colombia - Venezuela" }
 ]
